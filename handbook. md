@@ -1,0 +1,86 @@
+IMAGE CLASSIFIER – NO CODE
+
+1. Introduction
+
+Image Classification is a technology that uses Artificial Intelligence (AI) and Machine Learning (ML) to identify and classify images into different categories.
+
+A No-Code Image Classifier allows users to create an image classification model without writing programming code.
+
+2. Objective
+
+- To understand image classification.
+- To create an AI model without coding.
+- To identify different objects in images.
+- To learn the basic working of Machine Learning.
+
+3. What is Image Classification?
+
+Image Classification is the process of identifying an object or category in an image using Artificial Intelligence.
+
+For example:
+
+- Cat
+- Dog
+- Car
+- Flower
+- Bird
+
+4. Technologies Used
+
+- Artificial Intelligence
+- Machine Learning
+- Image Processing
+- Google Teachable Machine
+- Web Browser
+
+5. Working Procedure
+
+1. Open Google Teachable Machine.
+2. Select Image Project.
+3. Create different image classes.
+4. Upload or capture sample images.
+5. Train the model.
+6. Test the model using new images.
+7. Observe the classification results.
+
+6. Features
+
+- No programming required.
+- Easy-to-use interface.
+- Image recognition.
+- Fast model training.
+- Real-time image testing.
+
+7. Applications
+
+- Face recognition systems.
+- Medical image analysis.
+- Plant identification.
+- Animal identification.
+- Security systems.
+- Object detection.
+
+8. Advantages
+
+- Easy for beginners.
+- Saves development time.
+- No coding knowledge required.
+- Helps understand AI concepts.
+- User-friendly interface.
+
+9. Disadvantages
+
+- Accuracy depends on training images.
+- Requires sufficient sample images.
+- May classify unclear images incorrectly.
+- Performance can vary with lighting and image quality.
+
+10. Conclusion
+
+The No-Code Image Classifier is a useful AI project for beginners. It helps users understand image classification and Machine Learning without programming knowledge. This project provides practical knowledge about Artificial Intelligence.
+
+11. References
+
+- Google Teachable Machine – https://teachablemachine.withgoogle.com/
+- GitHub – https://github.com/
+- Google AI – https://ai.google/
